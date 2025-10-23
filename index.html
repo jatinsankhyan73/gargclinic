@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Manjari Garg, MD | Garg Clinic | Skin Specialist</title>
+    
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Link to the JavaScript file -->
+    <!-- 'defer' makes it load after the HTML is parsed -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- 
+      HEADER & NAVIGATION 
+    -->
+    <header class="header">
+        <nav class="container nav-container">
+            <!-- Logo / Clinic Name -->
+            <a href="#home" class="logo">
+                Garg Clinic
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-desktop">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#faq">Patient Info</a>
+                <a href="#contact">Contact</a>
+                <a href="#book" class="button button-primary">
+                    Book Appointment
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="nav-mobile-button">
+                <button id="mobile-menu-button" aria-label="Open navigation menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="nav-mobile-menu menu-hidden">
+            <a href="#home" class="nav-mobile-link">Home</a>
+            <a href="#about" class="nav-mobile-link">About</a>
+            <a href="#services" class="nav-mobile-link">Services</a>
+            <a href="#faq" class="nav-mobile-link">Patient Info</a>
+            <a href="#contact" class="nav-mobile-link">Contact</a>
+            <a href="#book" class="nav-mobile-link-button">
+                Book Appointment
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main>
+
+        <!-- 
+          SECTION 1: HOME (Hero)
+        -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <!-- Hero Text -->
+                <div class="hero-text">
+                    <h1>
+                        Dr. Manjari Garg, <span class="text-blue-600">MD</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Expert & Compassionate Dermatologist
+                    </p>
+                    <p class="hero-description">
+                        Providing world-class medical and cosmetic care for your skin's health and beauty. Your partner in achieving healthy, radiant skin.
+                    </p>
+                    <a href="#book" class="button button-primary button-large">
+                        Book Your Appointment
+                    </a>
+                </div>
+                <!-- Hero Image -->
+                <div class="hero-image">
+                    <!-- <img src="https://placehold.co/500x600/EBF8FF/3B82F6?text=Dr.+Manjari+Garg"  -->
+                    <img src="https://images.drlogy.com/assets/uploads/img/practice-profile/doctors/photo/dr-manjari-garg-38545.webp"
+                         alt="Dr. Manjari Garg, Dermatologist">
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Bar -->
+        <section class="trust-bar">
+            <div class="container trust-bar-container">
+                <div class="trust-bar-item">
+                    <strong>MBBS, MD</strong>
+                    Dermatology
+                </div>
+                <div class="trust-bar-item">
+                    <strong>Board-Certified</strong>
+                    Dermatologist
+                </div>
+                <div class="trust-bar-item">
+                    <strong>10+ Years</strong>
+                    of Experience
+                </div>
+                <div class="trust-bar-item">
+                    <strong>Top Skin Specialist</strong>
+                    Patient Recommended
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          SECTION 2: ABOUT DR. GARG
+        -->
+        <section id="about" class="section-padding">
+            <div class="container about-container">
+                <!-- About Image -->
+                <div class="about-image">
+                    <img src="https://top5doctor.com/wp-content/uploads/2023/02/Dr.-Manjari-Garg-gwalior-Detmatology-2.webp" 
+
+                         alt="Dr. Manjari Garg in her clinic"> 
+                </div>
+                <!-- About Text -->
+                <div class="about-text">
+                    <h2 class="section-title">
+                        Meet Dr. Manjari Garg
+                    </h2>
+                    <p class="about-quote">
+                        "My philosophy is simple: to provide the highest standard of dermatological care in a compassionate and comfortable environment. I believe in a patient-first approach, taking the time to understand your unique concerns and creating a personalized treatment plan that delivers results."
+                    </p>
+                    <p>
+                        Dr. Garg is a leading, board-certified dermatologist with extensive experience in clinical, cosmetic, and pediatric dermatology. She is dedicated to advancing skin health and provides patients with the most up-to-date, evidence-based treatments available.
+                    </p>
+                    
+                    <h3 class="subsection-title">
+                        Qualifications & Education
+                    </h3>
+                    <ul class="qualifications-list">
+                        <li><strong>MD (Dermatology, Venereology & Leprosy)</strong> - [University Name Here]</li>
+                        <li><strong>MBBS</strong> - [University Name Here]</li>
+                        <li>Fellowship in Cosmetic Dermatology - [Institution Name Here]</li>
+                        <li>Member, Indian Association of Dermatologists (IADVL)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          SECTION 3: SERVICES
+        -->
+        <section id="services" class="section-padding bg-gray-50">
+            <div class="container">
+                <h2 class="section-title text-center">
+                    Comprehensive Skin Care Services
+                </h2>
+                
+                <div class="services-grid">
+                    
+                    <!-- Service Card 1: Medical -->
+                    <div class="service-card">
+                        <h3>
+                            Medical Dermatology
+                        </h3>
+                        <p>
+                            Diagnosis and treatment of skin conditions for adults and children.
+                        </p>
+                        <ul class="service-list">
+                            <li>Acne & Rosacea Treatment</li>
+                            <li>Psoriasis & Eczema Management</li>
+                            <li>Skin Allergy & Patch Testing</li>
+                            <li>Hair Loss (Alopecia)</li>
+                            <li>Mole & Skin Cancer Screening</li>
+                            <li>Wart & Fungal Infection</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service Card 2: Cosmetic -->
+                    <div class="service-card">
+                        <h3>
+                            Cosmetic Dermatology
+                        </h3>
+                        <p>
+                            Enhancing your natural beauty with safe, advanced aesthetic treatments.
+                        </p>
+                        <ul class="service-list">
+                            <li>Chemical Peels</li>
+                            <li>Microneedling & PRP Therapy</li>
+                            <li>Botox & Dermal Fillers</li>
+                            <li>Laser Hair Removal</li>
+                            <li>Acne Scar Revision</li>
+                            <li>Anti-Aging Treatments</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service Card 3: Procedures -->
+                    <div class="service-card">
+                        <h3>
+                            Dermatologic Procedures
+                        </h3>
+                        <p>
+                            Minimally invasive procedures performed with precision and care in our clinic.
+                        </p>
+                        <ul class="service-list">
+                            <li>Skin Biopsy</li>
+                            <li>Cyst & Lipoma Removal</li>
+                            <li>Mole & Skin Tag Removal</li>
+                            <li>Cryotherapy</li>
+                            <li>Electrocautery</li>
+                            <li>Vitiligo Surgery</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          SECTION 4: TESTIMONIALS
+        -->
+        <section id="testimonials" class="section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">
+                    What Our Patients Say
+                </h2>
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "Dr. Garg is incredibly knowledgeable and patient. She explained my condition clearly and the treatment worked wonders. I highly recommend her."
+                        </p>
+                        <p class="testimonial-author">- Priya S.</p>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "The clinic is clean, and the staff is very welcoming. Dr. Manjari Garg took her time to listen to my concerns. My skin has never looked better!"
+                        </p>
+                        <p class="testimonial-author">- Rohan K.</p>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "I was nervous about my procedure, but Dr. Garg made me feel completely at ease. The entire process was painless and professional."
+                        </s
+                        <p class="testimonial-author">- A. Gupta</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          SECTION 5: PATIENT INFO / FAQ
+        -->
+        <section id="faq" class="section-padding bg-gray-50">
+            <div class="container faq-container">
+                <h2 class="section-title text-center">
+                    Patient Information & FAQs
+                </h2>
+                <div class="faq-list">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <h3>
+                            What should I bring to my first appointment?
+                        </h3>
+                        <p>
+                            Please bring a valid ID, your insurance card (if applicable), a list of any medications you are currently taking, and any relevant medical records.
+                        </p>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <h3>
+                            Do you accept insurance?
+                        </h3>
+                        <p>
+                            We accept a variety of insurance plans. Please call our clinic at <a href="tel:+91-XXX-XXXX-XXX">+919077517676</a> to verify if we accept your provider. We also offer convenient self-pay options.
+                        </p>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <h3>
+                            What is your cancellation policy?
+                        </h3>
+                        <p>
+                            We kindly request at least 24 hours' notice if you need to cancel or reschedule your appointment. This allows us to offer the time slot to another patient in need.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 
+          SECTION 6: BOOK APPOINTMENT (CTA)
+        -->
+        <section id="book" class="cta-section">
+             <div class="container text-center">
+                 <h2>
+                     Ready to Achieve Your Best Skin?
+                 </h2>
+                 <p class="cta-subtitle">
+                     Booking an appointment is easy. Call our clinic directly or use our online booking system to find a time that works for you.
+                 </p>
+                 <a href="#contact" class="button button-secondary button-large">
+                    Book Your Appointment Now
+                 </a>
+                 <p class="cta-phone">
+                     Or call us at: <a href="tel:+91-XXX-XXXX-XXX">+919077517676</a>
+                 </p>
+             </div>
+        </section>
+
+        <!-- 
+          SECTION 7: CONTACT & LOCATION
+        -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">
+                    Contact & Location
+                </h2>
+                <div class="contact-container">
+                    
+                    <!-- Contact Info & Hours -->
+                    <div class="contact-info">
+                        <h3>
+                            Garg Clinic
+                        </h3>
+                        <div class="info-group">
+                            <p>
+                                <strong>Address:</strong><br>
+                                33-35 Garg Clinic, Haksar Colony, 7th Crossing,<br>
+                                Morar , Madhya Pradesh-474006
+                            </p>
+                            <p>
+                                <strong>Phone:</strong><br>
+                                <a href="tel:+91-XXX-XXXX-XXX">+919077517676</a>
+                            </p>
+                            <p>
+                                <strong>Email:</strong><br>
+                                <a href="mailto:info@gargclinic.org">info@gargclinic.org</a>
+                            </p>
+                        </div>
+                        
+                        <h3>
+                            Clinic Hours
+                        </h3>
+                        <div class="info-group">
+                            <p><strong>Monday - Saturday:</strong> 11:00 AM - 14:00 PM</p>
+                            <p><strong>Monday - Saturday:</strong> 17:00 PM - 20:00 PM</p>
+                            <p><strong>Sunday:</strong> Closed</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Map & Form -->
+                    <div class="contact-form-map">
+                        
+                        <!-- 
+                          REPLACE THIS ENTIRE 'iframe' BLOCK
+                          with the code you copied from Google Maps.
+                        -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.930620233092!2d78.22073730976894!3d26.23144377696411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c14267833db5%3A0x9d0e75aeff3af71d!2sGARG%20CLINIC%20II%20ADVANCED%20CENTRE%20FOR%20EYE%20%26%20SKIN%20%26%20CHILD%20CARE!5e0!3m2!1sen!2sin!4v1761221453821!5m2!1sen!2sin" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="map-iframe"
+                        ></iframe>
+                        
+                        <!-- Simple Contact Form -->
+                        <h3>
+                            Send a Non-Urgent Inquiry
+                        </h3>
+                        <form action="#" method="POST" class="contact-form">
+                            <div>
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name">
+                            </div>
+                            <div>
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email">
+                            </div>
+                            <div>
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="button button-primary button-full">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+      FOOTER
+    -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <p>&copy; 2025 Garg Clinic. All rights reserved.</p>
+            <p class="footer-credit">Website by Shreyash & Jatin | Domain: gargclinic.org</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
